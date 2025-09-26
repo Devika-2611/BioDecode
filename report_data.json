@@ -1,0 +1,33 @@
+{
+"biomarkers": {
+"Comprehensive blood report": [
+{
+"name": "hemoglobin",
+"value": 11.5,
+"unit": "g/dL",
+"status": "Low"
+},
+{
+"name": "wbc",
+"value": 12000,
+"unit": "cells/uL",
+"status": "High"
+},
+{
+"name": "platelets",
+"value": 400000,
+"unit": "/uL",
+"status": "Normal"
+},
+{
+"name": "cholesterol",
+"value": {
+"ldl": 150,
+"hdl": 35
+},
+"unit": "mg/dL",
+"status": "High LDL and Low HDL"
+}
+]
+}
+}
